@@ -1,0 +1,124 @@
+{
+	"name": "Text Hover Reveal",
+	"slug": "text-hover-reveal",
+	"version": 1,
+	"description": "Each item shows a default heading; on hover the heading scrolls up and a secondary line scrolls in from below \u2014 list-of-services interaction.",
+	"dependencies": [],
+	"authorName": "@ybouane",
+	"authorUrl": "https://x.com/ybouane",
+	"tags": [
+		"hover",
+		"reveal",
+		"typography"
+	],
+	"category": "Typography",
+	"featured": false,
+	"dateCreated": 1781222400000,
+	"poster": "/images/heroes/text-hover-reveal.png",
+	"install": {
+		"package": "@crazygl/hero-text-hover-reveal"
+	},
+	"config": {
+		"managedWidth": true,
+		"innerWidth": 1200,
+		"managedHeight": true,
+		"defaultHeight": 720,
+		"styleInheritance": "none",
+		"usesCanvas": false,
+		"usesWebGL": false,
+		"usesThree": false,
+		"pointerTracking": false,
+		"resizeTracking": true,
+		"scrollTracking": false,
+		"supportsImages": false,
+		"supportsTransparency": true,
+		"interactive": true,
+		"supportsFontCustomization": true,
+		"interactivityModes": [
+			"pointer"
+		],
+		"interactivity": "pointer"
+	},
+	"customizer": {
+		"sections": [
+			{
+				"label": "Content",
+				"fields": [
+					{
+						"id": "items",
+						"label": "Items (label | reveal | url per line)",
+						"type": "textarea",
+						"default": "Brand identity | from logo to ledger | /work/brand\nMotion design | shipped without crunch | /work/motion\nWeb experiences | that feel inevitable | /work/web\nProduct strategy | where every screen earns its keep | /work/strategy",
+						"description": "One row per line, separated by `|`. The third column is an optional URL \u2014 when present the row renders as a link. External URLs (http/https) open in a new tab."
+					},
+					{
+						"id": "idleLoop",
+						"label": "Idle demo loop",
+						"type": "toggle",
+						"default": false,
+						"description": "Cycle the reveal through rows automatically when no pointer is hovering. Off keeps every row in its default state until a real hover fires."
+					}
+				]
+			},
+			{
+				"label": "Typography",
+				"fields": [
+					{
+						"id": "textColor",
+						"label": "Default colour",
+						"type": "color",
+						"default": "#ffffff"
+					},
+					{
+						"id": "revealColor",
+						"label": "Reveal colour",
+						"type": "color",
+						"default": "#5b8def"
+					},
+					{
+						"id": "fontSize",
+						"label": "Font size",
+						"type": "slider",
+						"default": 64,
+						"min": 18,
+						"max": 160,
+						"step": 1,
+						"unit": "px"
+					},
+					{
+						"id": "headingFontFamily",
+						"label": "Font",
+						"type": "font",
+						"default": "Inter"
+					},
+					{
+						"id": "headingFontWeight",
+						"label": "Weight",
+						"type": "slider",
+						"default": 700,
+						"min": 100,
+						"max": 900,
+						"step": 100
+					}
+				]
+			},
+			{
+				"label": "Backdrop",
+				"fields": [
+					{
+						"id": "transparentBackground",
+						"label": "Transparent background",
+						"type": "toggle",
+						"default": false
+					},
+					{
+						"id": "bgColor",
+						"label": "Background",
+						"type": "color",
+						"default": "#0a0c14"
+					}
+				]
+			}
+		]
+	}
+}
